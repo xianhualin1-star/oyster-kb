@@ -1,17 +1,17 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-16 13:10:32",
-  "total": 2088,
-  "newly_added": 19,
-  "url_count": 2088,
+  "updated_at": "2026-12-17 08:02:02",
+  "total": 2091,
+  "newly_added": 3,
+  "url_count": 2091,
   "categories": {
     "病害防控": 218,
-    "学术论文": 284,
+    "学术论文": 285,
     "种质标准": 340,
     "养殖规程": 491,
     "综合资料": 546,
-    "遗传育种": 175,
+    "遗传育种": 177,
     "专利文献": 34
   },
   "sources": {
@@ -390,7 +390,7 @@
     "SerpAPI Google公开检索：support.apple.com": 3,
     "SerpAPI Google公开检索：www.rolex.com": 1,
     "SerpAPI Google公开检索：www.sfb.gov.tw": 1,
-    "SerpAPI Google公开检索：en.china-fishery.cn": 2,
+    "SerpAPI Google公开检索：en.china-fishery.cn": 4,
     "SerpAPI Google公开检索：support.microsoft.com": 1,
     "SerpAPI Google公开检索：dialogue.earth": 2,
     "SerpAPI Google公开检索：www.booking.com": 1,
@@ -535,7 +535,8 @@
     "SerpAPI Google公开检索：scjg.sjz.gov.cn": 1,
     "SerpAPI Google公开检索：www.kingandwood.com": 1,
     "SerpAPI Google公开检索：researcher.tw": 1,
-    "SerpAPI Google公开检索：202.106.125.35": 1
+    "SerpAPI Google公开检索：202.106.125.35": 1,
+    "SerpAPI Google公开检索：yjs.shou.edu.cn": 1
   },
   "documents": [
     {
@@ -31733,6 +31734,51 @@
       "summary": "摘要: 目的 构建咬齿牡蛎动态能量收支(DEB)模型，研究水温、叶绿素浓度对其生长的影响，为牡蛎礁的选址、设计及可持续管理提供理论支持。 方法 通过室内生理实验测定了DEB ...",
       "content_length": 234,
       "added_at": "2026-12-16 13:10:16"
+    },
+    {
+      "id": "294e0a2cd0ad5153af01",
+      "title": "不同育性三倍体长牡蛎性腺发育过程中的营养成分比较",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：en.china-fishery.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://en.china-fishery.cn/cn/article/id/10b988a8-b102-49fe-b74d-73f7fa848c43",
+      "domain": "en.china-fishery.cn",
+      "date": "",
+      "content": "标题：不同育性三倍体长牡蛎性腺发育过程中的营养成分比较\n来源：SerpAPI Google公开检索：en.china-fishery.cn\n摘要/检索片段：研究表明不育型和可育型三倍体长牡蛎在繁殖季节营养成分存在明显的差异，不育型三倍体的糖原品质性状优于可育型，这为长牡蛎育性控制育种提供了重要参考依据。\nURL：http://en.china-fishery.cn/cn/article/id/10b988a8-b102-49fe-b74d-73f7fa848c43",
+      "summary": "研究表明不育型和可育型三倍体长牡蛎在繁殖季节营养成分存在明显的差异，不育型三倍体的糖原品质性状优于可育型，这为长牡蛎育性控制育种提供了重要参考依据。",
+      "content_length": 234,
+      "added_at": "2026-12-17 08:01:34"
+    },
+    {
+      "id": "e718ace8855b571104a6",
+      "title": "关于牡蛎的遗传学和育种问题",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：en.china-fishery.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://en.china-fishery.cn/article/id/19850211",
+      "domain": "en.china-fishery.cn",
+      "date": "",
+      "content": "标题：关于牡蛎的遗传学和育种问题\n来源：SerpAPI Google公开检索：en.china-fishery.cn\n摘要/检索片段：摘要: 牡蛎是世界上养殖最广的经济贝类,可是迄今所养殖的牡蛎仍都是野生型的群体,因此培育生长快抗病力强的新品种,已成为牡蛎养殖业的一个重要课题。近十年来对牡蛎 ...\nURL：http://en.china-fishery.cn/article/id/19850211",
+      "summary": "摘要: 牡蛎是世界上养殖最广的经济贝类,可是迄今所养殖的牡蛎仍都是野生型的群体,因此培育生长快抗病力强的新品种,已成为牡蛎养殖业的一个重要课题。近十年来对牡蛎 ...",
+      "content_length": 201,
+      "added_at": "2026-12-17 08:01:45"
+    },
+    {
+      "id": "45228a2d9411fbaac776",
+      "title": "上海海洋大学研究生学位论文格式排版.doc",
+      "category": "学术论文",
+      "source": "SerpAPI Google公开检索：yjs.shou.edu.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://yjs.shou.edu.cn/_upload/article/files/f0/21/c5eef95f42b18f2b31551bd04014/ad0ec2d2-63db-423d-a84f-90a34e1966d8.doc",
+      "domain": "yjs.shou.edu.cn",
+      "date": "",
+      "content": "标题：上海海洋大学研究生学位论文格式排版.doc\n来源：SerpAPI Google公开检索：yjs.shou.edu.cn\n摘要/检索片段：硕士学位论文摘要1500 字左右，博士学位论文摘要3000 字左右，关键词3-6 个 ... 在我国与蛤仔、泥蚶和牡蛎一起，有四大滩涂贝类的美称。缢蛏为主的蛏类养殖是我国 ...\nURL：https://yjs.shou.edu.cn/_upload/article/files/f0/21/c5eef95f42b18f2b31551bd04014/ad0ec2d2-63db-423d-a84f-90a34e1966d8.doc",
+      "summary": "硕士学位论文摘要1500 字左右，博士学位论文摘要3000 字左右，关键词3-6 个 ... 在我国与蛤仔、泥蚶和牡蛎一起，有四大滩涂贝类的美称。缢蛏为主的蛏类养殖是我国 ...",
+      "content_length": 286,
+      "added_at": "2026-12-17 08:01:45"
     }
   ]
 }
