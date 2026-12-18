@@ -1,17 +1,17 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-17 08:02:02",
-  "total": 2091,
-  "newly_added": 3,
-  "url_count": 2091,
+  "updated_at": "2026-12-18 07:44:32",
+  "total": 2096,
+  "newly_added": 5,
+  "url_count": 2096,
   "categories": {
-    "病害防控": 218,
-    "学术论文": 285,
-    "种质标准": 340,
+    "病害防控": 220,
+    "学术论文": 286,
+    "种质标准": 341,
     "养殖规程": 491,
     "综合资料": 546,
-    "遗传育种": 177,
+    "遗传育种": 178,
     "专利文献": 34
   },
   "sources": {
@@ -34,8 +34,8 @@
     "SerpAPI Google公开检索：www.fao.org": 12,
     "SerpAPI Google公开检索：syb.cas.cn": 1,
     "SerpAPI Google公开检索：fjnk.fjnyxb.cn": 2,
-    "SerpAPI Google公开检索：news.sciencenet.cn": 10,
-    "SerpAPI Google公开检索：www.china-fishery.cn": 16,
+    "SerpAPI Google公开检索：news.sciencenet.cn": 11,
+    "SerpAPI Google公开检索：www.china-fishery.cn": 17,
     "SerpAPI Google公开检索：www.sciengine.com": 17,
     "SerpAPI Google公开检索：www.qdio.ac.cn": 5,
     "SerpAPI Google公开检索：m.book118.com": 1,
@@ -156,7 +156,7 @@
     "SerpAPI Google公开检索：patent-image.qichacha.com": 2,
     "SerpAPI Google公开检索：m.cyol.com": 2,
     "SerpAPI Google公开检索：www.qdio.cas.cn": 3,
-    "SerpAPI Google公开检索：xuebao.jao.org.cn": 2,
+    "SerpAPI Google公开检索：xuebao.jao.org.cn": 3,
     "SerpAPI Google公开检索：scsio.cas.cn": 5,
     "SerpAPI Google公开检索：tatm.moa.gov.tw": 3,
     "SerpAPI Google公开检索：dianda.cqvip.com": 3,
@@ -536,7 +536,9 @@
     "SerpAPI Google公开检索：www.kingandwood.com": 1,
     "SerpAPI Google公开检索：researcher.tw": 1,
     "SerpAPI Google公开检索：202.106.125.35": 1,
-    "SerpAPI Google公开检索：yjs.shou.edu.cn": 1
+    "SerpAPI Google公开检索：yjs.shou.edu.cn": 1,
+    "SerpAPI Google公开检索：ask.orkg.org": 1,
+    "SerpAPI Google公开检索：hdxb.hqu.edu.cn": 1
   },
   "documents": [
     {
@@ -31779,6 +31781,81 @@
       "summary": "硕士学位论文摘要1500 字左右，博士学位论文摘要3000 字左右，关键词3-6 个 ... 在我国与蛤仔、泥蚶和牡蛎一起，有四大滩涂贝类的美称。缢蛏为主的蛏类养殖是我国 ...",
       "content_length": 286,
       "added_at": "2026-12-17 08:01:45"
+    },
+    {
+      "id": "7d5d9ab06558ec1a5ac3",
+      "title": "水产新品种“海蛎1号”问世 - 新闻- 科学网",
+      "category": "种质标准",
+      "source": "SerpAPI Google公开检索：news.sciencenet.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://news.sciencenet.cn/htmlnews/2020/10/447622.shtm",
+      "domain": "news.sciencenet.cn",
+      "date": "",
+      "content": "标题：水产新品种“海蛎1号”问世 - 新闻- 科学网\n来源：SerpAPI Google公开检索：news.sciencenet.cn\n摘要/检索片段：“海蛎1号”是该所贝类增养殖与育种生物技术团队在对牡蛎野生种质资源精细评估以及营养品质性状系统解析的基础上，利用分子育种结合传统育种手段，历时十余 ...\nURL：https://news.sciencenet.cn/htmlnews/2020/10/447622.shtm",
+      "summary": "“海蛎1号”是该所贝类增养殖与育种生物技术团队在对牡蛎野生种质资源精细评估以及营养品质性状系统解析的基础上，利用分子育种结合传统育种手段，历时十余 ...",
+      "content_length": 213,
+      "added_at": "2026-12-18 07:43:59"
+    },
+    {
+      "id": "aea27193843aaff1cab3",
+      "title": "太平洋牡蛎EST微卫星标记的筛选方法",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：ask.orkg.org",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://ask.orkg.org/de/item/141919238/EST",
+      "domain": "ask.orkg.org",
+      "date": "",
+      "content": "标题：太平洋牡蛎EST微卫星标记的筛选方法\n来源：SerpAPI Google公开检索：ask.orkg.org\n摘要/检索片段：... 本发明用于做太平洋牡蛎种质资源和遗传多样性的分析，分子群体遗传学、种质资源鉴定、遗传图谱的构建和功能基因的研究，进一步用于太平洋牡蛎的育种和养殖.\nURL：https://ask.orkg.org/de/item/141919238/EST",
+      "summary": "... 本发明用于做太平洋牡蛎种质资源和遗传多样性的分析，分子群体遗传学、种质资源鉴定、遗传图谱的构建和功能基因的研究，进一步用于太平洋牡蛎的育种和养殖.",
+      "content_length": 189,
+      "added_at": "2026-12-18 07:43:59"
+    },
+    {
+      "id": "c20b86e8e0c5de48f978",
+      "title": "环状弧菌感染养殖仿刺参的病原学与病理学研究",
+      "category": "病害防控",
+      "source": "SerpAPI Google公开检索：xuebao.jao.org.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://xuebao.jao.org.cn/cn/article/pdf/preview/10.3969/J.ISSN.2095-4972.20240812001.pdf",
+      "domain": "xuebao.jao.org.cn",
+      "date": "",
+      "content": "标题：环状弧菌感染养殖仿刺参的病原学与病理学研究\n来源：SerpAPI Google公开检索：xuebao.jao.org.cn\n摘要/检索片段：养殖过程中危害最为严重的病害，多种细菌可引 发仿刺参腐皮综合征。 … 记录仿刺参的患病及死亡动态。 … 仿刺参在14 天内的死亡率为100%，也证明了菌株FT2-H 携 带毒力基因的 ...\nURL：http://xuebao.jao.org.cn/cn/article/pdf/preview/10.3969/J.ISSN.2095-4972.20240812001.pdf",
+      "summary": "养殖过程中危害最为严重的病害，多种细菌可引 发仿刺参腐皮综合征。 … 记录仿刺参的患病及死亡动态。 … 仿刺参在14 天内的死亡率为100%，也证明了菌株FT2-H 携 带毒力基因的 ...",
+      "content_length": 261,
+      "added_at": "2026-12-18 07:44:09"
+    },
+    {
+      "id": "e19fe4777262588fd418",
+      "title": "夏季北黄海贝类养殖区环境因子,长牡蛎糖原和免疫指标变化的",
+      "category": "病害防控",
+      "source": "SerpAPI Google公开检索：www.china-fishery.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://www.china-fishery.cn/en/article/pdf/preview/10.11964/jfc.20220313357.pdf",
+      "domain": "www.china-fishery.cn",
+      "date": "",
+      "content": "标题：夏季北黄海贝类养殖区环境因子,长牡蛎糖原和免疫指标变化的\n来源：SerpAPI Google公开检索：www.china-fishery.cn\n摘要/检索片段：长牡蛎夏季死亡率达50%~ 90%[3].长牡蛎夏季大规模死亡的有效防控已成为… 牡蛎开始出现区域性死亡,死亡率达10%~30%. … 菌——弧菌的暴发风险, 在夏季应重点关注弧菌丰度及弧 ...\nURL：http://www.china-fishery.cn/en/article/pdf/preview/10.11964/jfc.20220313357.pdf",
+      "summary": "长牡蛎夏季死亡率达50%~ 90%[3].长牡蛎夏季大规模死亡的有效防控已成为… 牡蛎开始出现区域性死亡,死亡率达10%~30%. … 菌——弧菌的暴发风险, 在夏季应重点关注弧菌丰度及弧 ...",
+      "content_length": 265,
+      "added_at": "2026-12-18 07:44:09"
+    },
+    {
+      "id": "0217c783e71878a8ed9b",
+      "title": "如何写论文摘要- 《华侨大学学报（自然科学版）》",
+      "category": "学术论文",
+      "source": "SerpAPI Google公开检索：hdxb.hqu.edu.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://hdxb.hqu.edu.cn/docs/AuthorPark/details.aspx?documentid=126",
+      "domain": "hdxb.hqu.edu.cn",
+      "date": "",
+      "content": "标题：如何写论文摘要- 《华侨大学学报（自然科学版）》\n来源：SerpAPI Google公开检索：hdxb.hqu.edu.cn\n摘要/检索片段：一、摘要的概念和作用. 摘要又称概要、内容提要。摘要是以提供文献内容梗概为目的，不加评论和补充解释，简明、确切地记述文献重要内容的短文。\nURL：https://hdxb.hqu.edu.cn/docs/AuthorPark/details.aspx?documentid=126",
+      "summary": "一、摘要的概念和作用. 摘要又称概要、内容提要。摘要是以提供文献内容梗概为目的，不加评论和补充解释，简明、确切地记述文献重要内容的短文。",
+      "content_length": 214,
+      "added_at": "2026-12-18 07:44:14"
     }
   ]
 }
