@@ -1,16 +1,16 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-18 07:44:32",
-  "total": 2096,
-  "newly_added": 5,
-  "url_count": 2096,
+  "updated_at": "2026-12-19 07:28:22",
+  "total": 2098,
+  "newly_added": 2,
+  "url_count": 2098,
   "categories": {
     "病害防控": 220,
     "学术论文": 286,
     "种质标准": 341,
     "养殖规程": 491,
-    "综合资料": 546,
+    "综合资料": 548,
     "遗传育种": 178,
     "专利文献": 34
   },
@@ -73,7 +73,7 @@
     "SerpAPI Google公开检索：ndltd.ncl.edu.tw": 13,
     "SerpAPI Google公开检索：www.themoonlight.io": 3,
     "SerpAPI Google公开检索：openurl.ebsco.com": 3,
-    "SerpAPI Google公开检索：ethesys.lis.nsysu.edu.tw": 2,
+    "SerpAPI Google公开检索：ethesys.lis.nsysu.edu.tw": 3,
     "SerpAPI Google公开检索：www.biodiversity-science.net": 3,
     "SerpAPI Google公开检索：www.airitilibrary.com": 10,
     "SerpAPI Google公开检索：cpfd.cnki.com.cn": 4,
@@ -203,7 +203,7 @@
     "SerpAPI Google公开检索：m.tech.china.com": 1,
     "SerpAPI Google公开检索：patent.gbicom.cn": 2,
     "SerpAPI Google公开检索：yykxjz.ijournals.cn": 3,
-    "SerpAPI Google公开检索：china-fishery.cn": 1,
+    "SerpAPI Google公开检索：china-fishery.cn": 2,
     "SerpAPI Google公开检索：ndls.cnis.ac.cn": 2,
     "SerpAPI Google公开检索：ba.sacinfo.org.cn": 1,
     "SerpAPI Google公开检索：bbs.biaozhuns.com": 1,
@@ -31856,6 +31856,36 @@
       "summary": "一、摘要的概念和作用. 摘要又称概要、内容提要。摘要是以提供文献内容梗概为目的，不加评论和补充解释，简明、确切地记述文献重要内容的短文。",
       "content_length": 214,
       "added_at": "2026-12-18 07:44:14"
+    },
+    {
+      "id": "cc6fbdc341a815b83329",
+      "title": "咬齿牡蛎动态能量收支模型的参数获取及构建",
+      "category": "综合资料",
+      "source": "SerpAPI Google公开检索：china-fishery.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://china-fishery.cn/article/doi/10.11964/jfc.20250414976",
+      "domain": "china-fishery.cn",
+      "date": "",
+      "content": "标题：咬齿牡蛎动态能量收支模型的参数获取及构建\n来源：SerpAPI Google公开检索：china-fishery.cn\n摘要/检索片段：采用壳长与软体部湿重回归法计算形状系数δm;根据不同温度条件下牡蛎的呼吸耗氧率,计算获得阿伦纽斯温度TA;经45 d的饥饿实验,获得形成单位体积结构物质所需的能量EG,单位 ...\nURL：http://china-fishery.cn/article/doi/10.11964/jfc.20250414976",
+      "summary": "采用壳长与软体部湿重回归法计算形状系数δm;根据不同温度条件下牡蛎的呼吸耗氧率,计算获得阿伦纽斯温度TA;经45 d的饥饿实验,获得形成单位体积结构物质所需的能量EG,单位 ...",
+      "content_length": 226,
+      "added_at": "2026-12-19 07:28:04"
+    },
+    {
+      "id": "8d5f29fac46b7ed1d026",
+      "title": "博碩士論文etd-0729120-142007 詳細資訊",
+      "category": "综合资料",
+      "source": "SerpAPI Google公开检索：ethesys.lis.nsysu.edu.tw",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://ethesys.lis.nsysu.edu.tw/ETD-db/ETD-search-c/view_etd?URN=etd-0729120-142007",
+      "domain": "ethesys.lis.nsysu.edu.tw",
+      "date": "",
+      "content": "标题：博碩士論文etd-0729120-142007 詳細資訊\n来源：SerpAPI Google公开检索：ethesys.lis.nsysu.edu.tw\n摘要/检索片段：論文名稱. Title. 臺灣沿岸牡蠣體內累積顆粒物之探討. Accumulation of particulate matter in oysters collected from coastal waters of Taiwan ; 系所名稱. Department.\nURL：https://ethesys.lis.nsysu.edu.tw/ETD-db/ETD-search-c/view_etd?URN=etd-0729120-142007",
+      "summary": "論文名稱. Title. 臺灣沿岸牡蠣體內累積顆粒物之探討. Accumulation of particulate matter in oysters collected from coastal waters of Taiwan ; 系所名稱. Department.",
+      "content_length": 312,
+      "added_at": "2026-12-19 07:28:04"
     }
   ]
 }
