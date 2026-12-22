@@ -1,10 +1,10 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-21 08:23:21",
-  "total": 2114,
-  "newly_added": 11,
-  "url_count": 2114,
+  "updated_at": "2026-12-22 08:27:59",
+  "total": 2115,
+  "newly_added": 1,
+  "url_count": 2115,
   "categories": {
     "病害防控": 228,
     "学术论文": 287,
@@ -12,7 +12,7 @@
     "养殖规程": 495,
     "综合资料": 549,
     "遗传育种": 178,
-    "专利文献": 34
+    "专利文献": 35
   },
   "sources": {
     "Semantic Scholar公开论文题录": 8,
@@ -157,7 +157,7 @@
     "SerpAPI Google公开检索：m.cyol.com": 2,
     "SerpAPI Google公开检索：www.qdio.cas.cn": 3,
     "SerpAPI Google公开检索：xuebao.jao.org.cn": 3,
-    "SerpAPI Google公开检索：scsio.cas.cn": 5,
+    "SerpAPI Google公开检索：scsio.cas.cn": 6,
     "SerpAPI Google公开检索：tatm.moa.gov.tw": 3,
     "SerpAPI Google公开检索：dianda.cqvip.com": 3,
     "SerpAPI Google公开检索：www.gdzjtbt.com": 4,
@@ -32132,6 +32132,21 @@
       "summary": "牡蛎养殖方法，包括至少一养殖阶段(200)，该养殖阶段包括牡蛎的浸没期和机械露出期的交替，其中，机械露出期的持续时间在3小时到48小时之间；并且，两次机械露出期之间 ...",
       "content_length": 216,
       "added_at": "2026-12-21 08:23:05"
+    },
+    {
+      "id": "272784eb52915f881e26",
+      "title": "专利库----中科院南海海洋所",
+      "category": "专利文献",
+      "source": "SerpAPI Google公开检索：scsio.cas.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://scsio.cas.cn/sourcedb/cn/zlk/201512/t20151224_4502273.html",
+      "domain": "scsio.cas.cn",
+      "date": "",
+      "content": "标题：专利库----中科院南海海洋所\n来源：SerpAPI Google公开检索：scsio.cas.cn\n摘要/检索片段：本发明公开了一种以左壳放射嵴数目为标记的熊本牡蛎制种方法。 ... 本发明获得多嵴、寡嵴新品系比传统养殖的熊本牡蛎外观上更加整齐，同时其产量可以提高15-30%。\nURL：http://scsio.cas.cn/sourcedb/cn/zlk/201512/t20151224_4502273.html",
+      "summary": "本发明公开了一种以左壳放射嵴数目为标记的熊本牡蛎制种方法。 ... 本发明获得多嵴、寡嵴新品系比传统养殖的熊本牡蛎外观上更加整齐，同时其产量可以提高15-30%。",
+      "content_length": 213,
+      "added_at": "2026-12-22 08:27:35"
     }
   ]
 }
