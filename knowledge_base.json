@@ -1,17 +1,17 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-25 08:34:31",
-  "total": 2126,
+  "updated_at": "2026-12-26 08:08:56",
+  "total": 2127,
   "newly_added": 1,
-  "url_count": 2126,
+  "url_count": 2127,
   "categories": {
     "病害防控": 231,
     "学术论文": 289,
     "种质标准": 344,
     "养殖规程": 496,
     "综合资料": 549,
-    "遗传育种": 182,
+    "遗传育种": 183,
     "专利文献": 35
   },
   "sources": {
@@ -278,7 +278,7 @@
     "SerpAPI Google公开检索：www.xmoc.edu.cn": 1,
     "SerpAPI Google公开检索：ziliao.baidu.com": 2,
     "SerpAPI Google公开检索：kjt.fujian.gov.cn": 1,
-    "SerpAPI Google公开检索：hxdsb.fjdaily.com": 1,
+    "SerpAPI Google公开检索：hxdsb.fjdaily.com": 2,
     "SerpAPI Google公开检索：wenku.docs.qq.com": 1,
     "SerpAPI Google公开检索：xinwen.bjd.com.cn": 1,
     "SerpAPI Google公开检索：m3.nvri.gov.tw": 1,
@@ -32316,6 +32316,21 @@
       "summary": "研究了1 1 0mAg通过海水途径和食物途径在牡蛎中的积累和分布。结果表明,牡蛎能快速并大量吸收海水中的1 1 0mAg ,在实验期间的2 3d内,整体浓集系数(CF)最高可达2 4 67。",
       "content_length": 222,
       "added_at": "2026-12-25 08:34:12"
+    },
+    {
+      "id": "0a14f0fbf7c6c7aede24",
+      "title": "“蚝”种福建领跑 - 海峡都市报",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：hxdsb.fjdaily.com",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://hxdsb.fjdaily.com/pc/con/202305/25/content_276711.html",
+      "domain": "hxdsb.fjdaily.com",
+      "date": "",
+      "content": "标题：“蚝”种福建领跑 - 海峡都市报\n来源：SerpAPI Google公开检索：hxdsb.fjdaily.com\n摘要/检索片段：福建已攻克牡蛎三倍体育种技术的“卡脖子”难题，走在了世界牡蛎育种的最前列。三倍体牡蛎，顾名思义，就是比二倍体牡蛎多了一套染色体。和人类一样，普通 ...\nURL：https://hxdsb.fjdaily.com/pc/con/202305/25/content_276711.html",
+      "summary": "福建已攻克牡蛎三倍体育种技术的“卡脖子”难题，走在了世界牡蛎育种的最前列。三倍体牡蛎，顾名思义，就是比二倍体牡蛎多了一套染色体。和人类一样，普通 ...",
+      "content_length": 211,
+      "added_at": "2026-12-26 08:08:26"
     }
   ]
 }
