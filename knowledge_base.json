@@ -1,13 +1,13 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-26 08:08:56",
-  "total": 2127,
+  "updated_at": "2026-12-27 08:11:13",
+  "total": 2128,
   "newly_added": 1,
-  "url_count": 2127,
+  "url_count": 2128,
   "categories": {
     "病害防控": 231,
-    "学术论文": 289,
+    "学术论文": 290,
     "种质标准": 344,
     "养殖规程": 496,
     "综合资料": 549,
@@ -548,7 +548,8 @@
     "SerpAPI Google公开检索：nyncj.dg.gov.cn": 1,
     "SerpAPI Google公开检索：hbnysy.hubei.gov.cn": 1,
     "SerpAPI Google公开检索：www.51315.org.cn": 1,
-    "SerpAPI Google公开检索：www.hnxb.org.cn": 1
+    "SerpAPI Google公开检索：www.hnxb.org.cn": 1,
+    "SerpAPI Google公开检索：www.chinagene.cn": 1
   },
   "documents": [
     {
@@ -32331,6 +32332,21 @@
       "summary": "福建已攻克牡蛎三倍体育种技术的“卡脖子”难题，走在了世界牡蛎育种的最前列。三倍体牡蛎，顾名思义，就是比二倍体牡蛎多了一套染色体。和人类一样，普通 ...",
       "content_length": 211,
       "added_at": "2026-12-26 08:08:26"
+    },
+    {
+      "id": "8a1204b2da51c333ecb0",
+      "title": "牡蛎遗传育种的研究进展",
+      "category": "学术论文",
+      "source": "SerpAPI Google公开检索：www.chinagene.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://www.chinagene.cn/CN/Y1985/V7/I2/37",
+      "domain": "www.chinagene.cn",
+      "date": "",
+      "content": "标题：牡蛎遗传育种的研究进展\n来源：SerpAPI Google公开检索：www.chinagene.cn\n摘要/检索片段：摘要/Abstract. 摘要： 随着牡蛎养殖业的发展，牡砺种苗生产和养殖技术都有了很大的提高。近10年来，虽然牡蝠遗传学和育种的研究有T一些进展（Longwell, 1976; Newkirk ...\nURL：https://www.chinagene.cn/CN/Y1985/V7/I2/37",
+      "summary": "摘要/Abstract. 摘要： 随着牡蛎养殖业的发展，牡砺种苗生产和养殖技术都有了很大的提高。近10年来，虽然牡蝠遗传学和育种的研究有T一些进展（Longwell, 1976; Newkirk ...",
+      "content_length": 210,
+      "added_at": "2026-12-27 08:10:50"
     }
   ]
 }
