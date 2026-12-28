@@ -1,17 +1,17 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-27 08:11:13",
-  "total": 2128,
-  "newly_added": 1,
-  "url_count": 2128,
+  "updated_at": "2026-12-28 09:20:51",
+  "total": 2130,
+  "newly_added": 2,
+  "url_count": 2130,
   "categories": {
     "病害防控": 231,
     "学术论文": 290,
-    "种质标准": 344,
+    "种质标准": 345,
     "养殖规程": 496,
     "综合资料": 549,
-    "遗传育种": 183,
+    "遗传育种": 184,
     "专利文献": 35
   },
   "sources": {
@@ -21,14 +21,14 @@
     "SerpAPI Google公开检索：amr.sz.gov.cn": 1,
     "SerpAPI Google公开检索：maribreeding.com": 1,
     "SerpAPI Google公开检索：www.rushan.gov.cn": 5,
-    "SerpAPI Google公开检索：std.samr.gov.cn": 19,
+    "SerpAPI Google公开检索：std.samr.gov.cn": 20,
     "SerpAPI Google公开检索：hyyysci.com": 2,
     "SerpAPI Google公开检索：scjgj.weihai.gov.cn": 1,
     "SerpAPI Google公开检索：www.encyclopedie-environnement.org": 3,
     "SerpAPI Google公开检索：yyj.moa.gov.cn": 5,
     "SerpAPI Google公开检索：patents.google.com": 79,
     "SerpAPI Google公开检索：www.cabidigitallibrary.org": 5,
-    "SerpAPI Google公开检索：www.aquaticjournal.com": 24,
+    "SerpAPI Google公开检索：www.aquaticjournal.com": 25,
     "SerpAPI Google公开检索：baike.baidu.com": 23,
     "SerpAPI Google公开检索：xuebao.dlou.edu.cn": 9,
     "SerpAPI Google公开检索：www.fao.org": 14,
@@ -32347,6 +32347,36 @@
       "summary": "摘要/Abstract. 摘要： 随着牡蛎养殖业的发展，牡砺种苗生产和养殖技术都有了很大的提高。近10年来，虽然牡蝠遗传学和育种的研究有T一些进展（Longwell, 1976; Newkirk ...",
       "content_length": 210,
       "added_at": "2026-12-27 08:10:50"
+    },
+    {
+      "id": "64484d8818160381d3d1",
+      "title": "太平洋牡蛎 - 全国标准信息公共服务平台",
+      "category": "种质标准",
+      "source": "SerpAPI Google公开检索：std.samr.gov.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?mode=p&id=c6nUkf9k94A%3D",
+      "domain": "std.samr.gov.cn",
+      "date": "",
+      "content": "标题：太平洋牡蛎 - 全国标准信息公共服务平台\n来源：SerpAPI Google公开检索：std.samr.gov.cn\n摘要/检索片段：国家标准《太平洋牡蛎》 由TC156（全国水产标准化技术委员会）归口，TC156SC2（全国水产标准化技术委员会海水养殖分会）执行 ，主管部门为农业农村部。\nURL：https://std.samr.gov.cn/gb/search/gbDetailed?mode=p&id=c6nUkf9k94A%3D",
+      "summary": "国家标准《太平洋牡蛎》 由TC156（全国水产标准化技术委员会）归口，TC156SC2（全国水产标准化技术委员会海水养殖分会）执行 ，主管部门为农业农村部。",
+      "content_length": 222,
+      "added_at": "2026-12-28 09:20:09"
+    },
+    {
+      "id": "7af40219b50f1d33e4e5",
+      "title": "三倍体牡蛎性腺发育的组织学研究",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：www.aquaticjournal.com",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://www.aquaticjournal.com/article/id/532c3e67-4a58-42ab-8c35-15df64b11b9e",
+      "domain": "www.aquaticjournal.com",
+      "date": "",
+      "content": "标题：三倍体牡蛎性腺发育的组织学研究\n来源：SerpAPI Google公开检索：www.aquaticjournal.com\n摘要/检索片段：三倍体牡蛎性腺发育与二倍体同步,可分为增殖期、生长期、成熟期、排放期和休止期,但产生的成熟雌、雄配子数明显少于二倍体。实验中所发现的染色体条数不足30条的非整倍体 ...\nURL：http://www.aquaticjournal.com/article/id/532c3e67-4a58-42ab-8c35-15df64b11b9e",
+      "summary": "三倍体牡蛎性腺发育与二倍体同步,可分为增殖期、生长期、成熟期、排放期和休止期,但产生的成熟雌、雄配子数明显少于二倍体。实验中所发现的染色体条数不足30条的非整倍体 ...",
+      "content_length": 239,
+      "added_at": "2026-12-28 09:20:14"
     }
   ]
 }
