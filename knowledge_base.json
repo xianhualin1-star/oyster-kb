@@ -1,17 +1,17 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-28 09:20:51",
-  "total": 2130,
-  "newly_added": 2,
-  "url_count": 2130,
+  "updated_at": "2026-12-29 09:05:32",
+  "total": 2134,
+  "newly_added": 4,
+  "url_count": 2134,
   "categories": {
     "病害防控": 231,
-    "学术论文": 290,
+    "学术论文": 291,
     "种质标准": 345,
     "养殖规程": 496,
     "综合资料": 549,
-    "遗传育种": 184,
+    "遗传育种": 187,
     "专利文献": 35
   },
   "sources": {
@@ -157,7 +157,7 @@
     "SerpAPI Google公开检索：m.cyol.com": 2,
     "SerpAPI Google公开检索：www.qdio.cas.cn": 3,
     "SerpAPI Google公开检索：xuebao.jao.org.cn": 3,
-    "SerpAPI Google公开检索：scsio.cas.cn": 6,
+    "SerpAPI Google公开检索：scsio.cas.cn": 7,
     "SerpAPI Google公开检索：tatm.moa.gov.tw": 3,
     "SerpAPI Google公开检索：dianda.cqvip.com": 3,
     "SerpAPI Google公开检索：www.gdzjtbt.com": 4,
@@ -549,7 +549,10 @@
     "SerpAPI Google公开检索：hbnysy.hubei.gov.cn": 1,
     "SerpAPI Google公开检索：www.51315.org.cn": 1,
     "SerpAPI Google公开检索：www.hnxb.org.cn": 1,
-    "SerpAPI Google公开检索：www.chinagene.cn": 1
+    "SerpAPI Google公开检索：www.chinagene.cn": 1,
+    "SerpAPI Google公开检索：yyyj.xml-journal.net": 1,
+    "SerpAPI Google公开检索：wap.sciencenet.cn": 1,
+    "SerpAPI Google公开检索：etheses.lib.ntust.edu.tw": 1
   },
   "documents": [
     {
@@ -32377,6 +32380,66 @@
       "summary": "三倍体牡蛎性腺发育与二倍体同步,可分为增殖期、生长期、成熟期、排放期和休止期,但产生的成熟雌、雄配子数明显少于二倍体。实验中所发现的染色体条数不足30条的非整倍体 ...",
       "content_length": 239,
       "added_at": "2026-12-28 09:20:14"
+    },
+    {
+      "id": "cfe3be424dd8a83d0ba0",
+      "title": "南海海洋所|首个国审杂交三倍体牡蛎“中科1号”水产新品种获批",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：scsio.cas.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://scsio.cas.cn/news/kydt/202612/t20261202_8319390.html",
+      "domain": "scsio.cas.cn",
+      "date": "",
+      "content": "标题：南海海洋所|首个国审杂交三倍体牡蛎“中科1号”水产新品种获批\n来源：SerpAPI Google公开检索：scsio.cas.cn\n摘要/检索片段：新品种呈现出杂种和三倍体的双重优势，具有生长快、品质优、产量高、肥满度好、耐高温等经济性状优势，形成了我国牡蛎养殖面积最大的新品种，在南、北方 ...\nURL：https://scsio.cas.cn/news/kydt/202612/t20261202_8319390.html",
+      "summary": "新品种呈现出杂种和三倍体的双重优势，具有生长快、品质优、产量高、肥满度好、耐高温等经济性状优势，形成了我国牡蛎养殖面积最大的新品种，在南、北方 ...",
+      "content_length": 217,
+      "added_at": "2026-12-29 09:04:58"
+    },
+    {
+      "id": "028ad410c4e78f7b06f9",
+      "title": "牡蛎三倍体育种技术研究进展",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：yyyj.xml-journal.net",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://yyyj.xml-journal.net/cn/article/id/9117",
+      "domain": "yyyj.xml-journal.net",
+      "date": "",
+      "content": "标题：牡蛎三倍体育种技术研究进展\n来源：SerpAPI Google公开检索：yyyj.xml-journal.net\n摘要/检索片段：牡蛎三倍体诱导方法包括二倍体与四倍体的生物杂交方法,温度休克、静水压、电休克、渗透压等物理诱导方法,CB、6-DMAP、咖啡因等化学诱导方法。通过本文的综述,以期为牡蛎及 ...\nURL：http://yyyj.xml-journal.net/cn/article/id/9117",
+      "summary": "牡蛎三倍体诱导方法包括二倍体与四倍体的生物杂交方法,温度休克、静水压、电休克、渗透压等物理诱导方法,CB、6-DMAP、咖啡因等化学诱导方法。通过本文的综述,以期为牡蛎及 ...",
+      "content_length": 208,
+      "added_at": "2026-12-29 09:04:58"
+    },
+    {
+      "id": "a9069dd6a7bb90be43c9",
+      "title": "三倍体牡蛎“中科1号”获批水产新品种",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：wap.sciencenet.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://wap.sciencenet.cn/mobile.php?type=detail&cat=news&id=575799&mobile=1",
+      "domain": "wap.sciencenet.cn",
+      "date": "",
+      "content": "标题：三倍体牡蛎“中科1号”获批水产新品种\n来源：SerpAPI Google公开检索：wap.sciencenet.cn\n摘要/检索片段：这是我国首个获批并实现产业化应用的国审异源杂交三倍体牡蛎，标志着我国牡蛎育种取得重要突破，将为蓝色粮仓建设和水产种业振兴提供重要的良种支撑。\nURL：https://wap.sciencenet.cn/mobile.php?type=detail&cat=news&id=575799&mobile=1",
+      "summary": "这是我国首个获批并实现产业化应用的国审异源杂交三倍体牡蛎，标志着我国牡蛎育种取得重要突破，将为蓝色粮仓建设和水产种业振兴提供重要的良种支撑。",
+      "content_length": 221,
+      "added_at": "2026-12-29 09:04:58"
+    },
+    {
+      "id": "84ce62cfdbe083e8901e",
+      "title": "牡蠣殼灰1 - 查詢結果｜國立臺灣科技大學博碩士論文系統",
+      "category": "学术论文",
+      "source": "SerpAPI Google公开检索：etheses.lib.ntust.edu.tw",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://etheses.lib.ntust.edu.tw/search/?query_term=Binder&query_field=ekeyword&query_op=&match_type=phrase&filter_bool=and&filter_term=%22%E7%89%A1%E8%A0%A3%E6%AE%BC%E7%81%B0%22&filter_field=ckeyword.raw&filter_op=term",
+      "domain": "etheses.lib.ntust.edu.tw",
+      "date": "",
+      "content": "标题：牡蠣殼灰1 - 查詢結果｜國立臺灣科技大學博碩士論文系統\n来源：SerpAPI Google公开检索：etheses.lib.ntust.edu.tw\n摘要/检索片段：牡蠣殼灰和FGD石膏對F型飛灰基無機聚合物漿體工程性質之影響碩士生：洪梅星指導教授：張大鵬博士時間：民國一O九年七月摘要這項研究探討了用煅燒的牡蠣殼灰（OSA） ...\nURL：https://etheses.lib.ntust.edu.tw/search/?query_term=Binder&query_field=ekeyword&query_op=&match_type=phrase&filter_bool=and&filter_term=%22%E7%89%A1%E8%A0%A3%E6%AE%BC%E7%81%B0%22&filter_field=ckeyword.raw&filter_op=term",
+      "summary": "牡蠣殼灰和FGD石膏對F型飛灰基無機聚合物漿體工程性質之影響碩士生：洪梅星指導教授：張大鵬博士時間：民國一O九年七月摘要這項研究探討了用煅燒的牡蠣殼灰（OSA） ...",
+      "content_length": 395,
+      "added_at": "2026-12-29 09:05:19"
     }
   ]
 }
