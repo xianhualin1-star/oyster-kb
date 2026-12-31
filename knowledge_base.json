@@ -1,18 +1,18 @@
 {
   "name": "生蚝AI知识库",
   "version": "5.0-incremental-no-builtin",
-  "updated_at": "2026-12-30 08:59:16",
-  "total": 2140,
+  "updated_at": "2026-12-31 08:57:12",
+  "total": 2146,
   "newly_added": 6,
-  "url_count": 2140,
+  "url_count": 2146,
   "categories": {
     "病害防控": 231,
     "学术论文": 291,
     "种质标准": 346,
-    "养殖规程": 498,
+    "养殖规程": 502,
     "综合资料": 550,
-    "遗传育种": 189,
-    "专利文献": 35
+    "遗传育种": 190,
+    "专利文献": 36
   },
   "sources": {
     "Semantic Scholar公开论文题录": 8,
@@ -61,7 +61,7 @@
     "SerpAPI Google公开检索：www.mass.gov": 4,
     "SerpAPI Google公开检索：www.ebiotrade.com": 4,
     "SerpAPI Google公开检索：mobile.gscdc.cn": 1,
-    "SerpAPI Google公开检索：dbba.sacinfo.org.cn": 8,
+    "SerpAPI Google公开检索：dbba.sacinfo.org.cn": 9,
     "SerpAPI Google公开检索：down.foodmate.net": 9,
     "SerpAPI Google公开检索：zwgk.mct.gov.cn": 2,
     "SerpAPI Google公开检索：zh.wikipedia.org": 6,
@@ -390,7 +390,7 @@
     "SerpAPI Google公开检索：support.apple.com": 3,
     "SerpAPI Google公开检索：www.rolex.com": 1,
     "SerpAPI Google公开检索：www.sfb.gov.tw": 1,
-    "SerpAPI Google公开检索：en.china-fishery.cn": 4,
+    "SerpAPI Google公开检索：en.china-fishery.cn": 5,
     "SerpAPI Google公开检索：support.microsoft.com": 1,
     "SerpAPI Google公开检索：dialogue.earth": 2,
     "SerpAPI Google公开检索：www.booking.com": 1,
@@ -554,7 +554,11 @@
     "SerpAPI Google公开检索：wap.sciencenet.cn": 1,
     "SerpAPI Google公开检索：etheses.lib.ntust.edu.tw": 1,
     "SerpAPI Google公开检索：wuli.wiki": 1,
-    "SerpAPI Google公开检索：www.fishbase.se": 1
+    "SerpAPI Google公开检索：www.fishbase.se": 1,
+    "SerpAPI Google公开检索：www.schinafish.cn": 1,
+    "SerpAPI Google公开检索：v.gxnews.com.cn": 1,
+    "SerpAPI Google公开检索：shhydxxb.com": 1,
+    "SerpAPI Google公开检索：m.tianyancha.com": 1
   },
   "documents": [
     {
@@ -32532,6 +32536,96 @@
       "summary": "CN101653104B 一种增加珍珠微量元素含量的养殖方法An increase in trace element content of pearl farming methods ... CN102265797A 一种牡蛎生态冰温保活流通方法 ...",
       "content_length": 312,
       "added_at": "2026-12-30 08:58:58"
+    },
+    {
+      "id": "455d6c8ba9258e678c94",
+      "title": "太平洋牡蛎微卫星引物对三角帆蚌的适用性研究(英文)",
+      "category": "遗传育种",
+      "source": "SerpAPI Google公开检索：en.china-fishery.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "http://en.china-fishery.cn/article/id/20060103",
+      "domain": "en.china-fishery.cn",
+      "date": "",
+      "content": "标题：太平洋牡蛎微卫星引物对三角帆蚌的适用性研究(英文)\n来源：SerpAPI Google公开检索：en.china-fishery.cn\n摘要/检索片段：本研究选取已发表的32对太平洋牡蛎的微卫星引物在三角帆蚌基因组DNA中进行PCR扩增，探讨太平洋牡蛎的引物用于三角帆蚌基因组微卫星分析的可能性。\nURL：http://en.china-fishery.cn/article/id/20060103",
+      "summary": "本研究选取已发表的32对太平洋牡蛎的微卫星引物在三角帆蚌基因组DNA中进行PCR扩增，探讨太平洋牡蛎的引物用于三角帆蚌基因组微卫星分析的可能性。",
+      "content_length": 202,
+      "added_at": "2026-12-31 08:56:50"
+    },
+    {
+      "id": "4870debb63a9c477fc8e",
+      "title": "钝缀锦蛤规模化人工育苗技术研究",
+      "category": "养殖规程",
+      "source": "SerpAPI Google公开检索：www.schinafish.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://www.schinafish.cn/en/article/pdf/preview/10.12131/20220262.pdf",
+      "domain": "www.schinafish.cn",
+      "date": "",
+      "content": "标题：钝缀锦蛤规模化人工育苗技术研究\n来源：SerpAPI Google公开检索：www.schinafish.cn\n摘要/检索片段：摘要: 基于钝缀锦蛤(Tapes dorsatus) 规模化养殖面临的种苗供应问题,采用单因素对比实验法,开展了钝缀锦蛤苗种. 繁育关键技术研究,为其种苗大规模培育提供参考.\nURL：https://www.schinafish.cn/en/article/pdf/preview/10.12131/20220262.pdf",
+      "summary": "摘要: 基于钝缀锦蛤(Tapes dorsatus) 规模化养殖面临的种苗供应问题,采用单因素对比实验法,开展了钝缀锦蛤苗种. 繁育关键技术研究,为其种苗大规模培育提供参考.",
+      "content_length": 229,
+      "added_at": "2026-12-31 08:56:55"
+    },
+    {
+      "id": "de38d1f07e06abca069f",
+      "title": "脆甜生蚝是怎么繁育的？带你一探究竟",
+      "category": "养殖规程",
+      "source": "SerpAPI Google公开检索：v.gxnews.com.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://v.gxnews.com.cn/a/22023348",
+      "domain": "v.gxnews.com.cn",
+      "date": "",
+      "content": "标题：脆甜生蚝是怎么繁育的？带你一探究竟\n来源：SerpAPI Google公开检索：v.gxnews.com.cn\n摘要/检索片段：生蚝繁育过程包括选种、受精、育苗、幼虫培育，以及藻类喂养，最终养成脆甜生蚝。\nURL：https://v.gxnews.com.cn/a/22023348",
+      "summary": "生蚝繁育过程包括选种、受精、育苗、幼虫培育，以及藻类喂养，最终养成脆甜生蚝。",
+      "content_length": 144,
+      "added_at": "2026-12-31 08:56:55"
+    },
+    {
+      "id": "31ad536b98b4ab71d165",
+      "title": "卵形鲳鲹苗种人工繁育技术规程",
+      "category": "养殖规程",
+      "source": "SerpAPI Google公开检索：dbba.sacinfo.org.cn",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://dbba.sacinfo.org.cn/portal/download/91a736e5a0cd0f597408cc89bd9b5a53",
+      "domain": "dbba.sacinfo.org.cn",
+      "date": "",
+      "content": "标题：卵形鲳鲹苗种人工繁育技术规程\n来源：SerpAPI Google公开检索：dbba.sacinfo.org.cn\n摘要/检索片段：为规范卵形鲳鲹苗种人工繁育技术，提高卵形鲳鲹的增养殖技术水平 ... 育苗用水经过沙滤、沉淀，入池前再经250目筛绢过滤。仔鱼孵化出来后，即 ...\nURL：https://dbba.sacinfo.org.cn/portal/download/91a736e5a0cd0f597408cc89bd9b5a53",
+      "summary": "为规范卵形鲳鲹苗种人工繁育技术，提高卵形鲳鲹的增养殖技术水平 ... 育苗用水经过沙滤、沉淀，入池前再经250目筛绢过滤。仔鱼孵化出来后，即 ...",
+      "content_length": 223,
+      "added_at": "2026-12-31 08:56:55"
+    },
+    {
+      "id": "302f17a49701f902a9f1",
+      "title": "花尾胡椒鲷的人工繁殖 - 上海海洋大学学报",
+      "category": "养殖规程",
+      "source": "SerpAPI Google公开检索：shhydxxb.com",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://shhydxxb.com/shhy/article/abstract/20000224",
+      "domain": "shhydxxb.com",
+      "date": "",
+      "content": "标题：花尾胡椒鲷的人工繁殖 - 上海海洋大学学报\n来源：SerpAPI Google公开检索：shhydxxb.com\n摘要/检索片段：报导了1999年5月13日至7月5日进行的花尾胡椒鲷人工育苗技术研究。培育获得平均全长24．3mm、平均体重0．29g的幼鱼鱼苗3．0万尾，育苗 ...\nURL：https://shhydxxb.com/shhy/article/abstract/20000224",
+      "summary": "报导了1999年5月13日至7月5日进行的花尾胡椒鲷人工育苗技术研究。培育获得平均全长24．3mm、平均体重0．29g的幼鱼鱼苗3．0万尾，育苗 ...",
+      "content_length": 200,
+      "added_at": "2026-12-31 08:56:55"
+    },
+    {
+      "id": "71e74270298221a53d58",
+      "title": "CN106305536A_牡蛎木架式养殖方法未知- 专利",
+      "category": "专利文献",
+      "source": "SerpAPI Google公开检索：m.tianyancha.com",
+      "source_type": "search_result",
+      "has_url": true,
+      "url": "https://m.tianyancha.com/zhuanli/1e2edc47e7b14152868ece3107c5d0c5",
+      "domain": "m.tianyancha.com",
+      "date": "",
+      "content": "标题：CN106305536A_牡蛎木架式养殖方法未知- 专利\n来源：SerpAPI Google公开检索：m.tianyancha.com\n摘要/检索片段：摘要：本发明公开了一种牡蛎木架式养殖方法，包括以下步骤：选择养殖场地，搭木架：以3‑4米长木杆一端削尖作为木桩，木桩表面包覆塑料，将木桩间隔的插在养殖场地，木 ...\nURL：https://m.tianyancha.com/zhuanli/1e2edc47e7b14152868ece3107c5d0c5",
+      "summary": "摘要：本发明公开了一种牡蛎木架式养殖方法，包括以下步骤：选择养殖场地，搭木架：以3‑4米长木杆一端削尖作为木桩，木桩表面包覆塑料，将木桩间隔的插在养殖场地，木 ...",
+      "content_length": 232,
+      "added_at": "2026-12-31 08:57:06"
     }
   ]
 }
